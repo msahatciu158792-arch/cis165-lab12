@@ -10,3 +10,5 @@ A specific check used the required array `[8, 10, 125, 17, 50, 5, 13, 138, 87, 9
 I also checked target 0 and target 200, which produced 0 and 10. Both files compiled with `g++ -std=c++17 -Wall -Wextra` in the test environment.
 
 I can now trace a `for` loop through an array and explain how the comparisons update a result or counter.
+I still need more practice writing the programs independently and checking my own work before running it.
+I believe I can reach a level where I don't ai as much as I did in the beginning I understand this class way better
